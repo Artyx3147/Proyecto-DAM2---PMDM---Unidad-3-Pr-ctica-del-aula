@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">P5 Imágenes</string>
+    <string name="info">%1$d x %2$d px · \%3$d KB en memoria</string>
+    <string name="original">Original</string>
+    <string name="gris">Escala de grises</string>
+    <string name="sepia">Sepia</string>
+    <string name="invertir">Invertir</string>
+    <string name="rotar">Rotar 90°</string>
+    <string name="elegir">Elegir foto</string>
+    <string name="exportar">Comparar</string>
+    <string name="guardar">Guardar en galería</string>
+    <string name="desc_imagen">Imagen que se está editando</string>
+    <string name="brillo_fmt">Brillo: %1$d</string>
+    <string name="contraste_fmt">Contraste: %1$.1f</string>
+    <string name="calidad_fmt">Calidad: %1$d</string>
+</resources>
